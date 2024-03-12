@@ -4,4 +4,4 @@ In our system, we have three types of users: clients, admin, employees, each wit
 
 
 ## Developing Tools and Languages:
-C#, SQL, HTML, CSS and JavaScript. Bootstrap Entity Framework Core. Asp.net MVC.
+C#, SQL, HTML, CSS and JavaScript. Bootstrap Entity Framework Core. Asp.net Core MVC 6.
